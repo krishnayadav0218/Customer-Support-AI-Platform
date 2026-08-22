@@ -1,6 +1,0 @@
-fastapi
-uvicorn[standard]
-sqlmodel
-requests
-pydantic
-psycopg2-binary
